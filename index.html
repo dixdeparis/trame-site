@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trame — maison mère de plusieurs filières</title>
+<meta name="description" content="Trame réunit plusieurs filières — livraison, élevage, agriculture — sous une même exigence de qualité et de suivi.">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<style>
+  :root { --night:#0E1F3D; --turq:#2BB3A3; --coral:#FF6B4A; --fog:#F7F9FC; --graphite:#2A2F3A; --muted:#5B6373; --line:#E1E6EE; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: Inter, system-ui, -apple-system, "Segoe UI", Arial, sans-serif; color:var(--graphite); background:var(--fog); line-height:1.6; }
+  header { background:var(--night); color:#fff; }
+  .wrap { max-width:960px; margin:0 auto; padding:0 24px; }
+  nav { display:flex; align-items:center; gap:12px; padding:18px 0; font-weight:700; letter-spacing:.02em; }
+  nav img { width:34px; height:34px; }
+  .hero { padding:72px 0 64px; }
+  .hero h1 { font-size:44px; line-height:1.15; margin:0 0 16px; font-weight:800; }
+  .hero p { font-size:19px; color:#D6DEEA; max-width:620px; margin:0; }
+  .hero .accent { color:var(--coral); }
+  section { padding:56px 0; }
+  h2 { font-size:28px; margin:0 0 20px; color:var(--night); }
+  .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:20px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:10px; padding:24px; }
+  .card h3 { margin:0 0 8px; color:var(--night); font-size:19px; }
+  .card p { margin:0; color:var(--muted); font-size:15px; }
+  .tag { display:inline-block; margin-top:14px; font-size:12px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:var(--turq); }
+  .tag.soon { color:var(--muted); }
+  .values { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:20px; }
+  .values div { border-top:3px solid var(--turq); padding-top:12px; }
+  .values strong { display:block; color:var(--night); margin-bottom:4px; }
+  .values span { color:var(--muted); font-size:15px; }
+  footer { background:var(--night); color:#AEB8C8; padding:28px 0; font-size:14px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav><img src="mark.svg" alt="" aria-hidden="true">Trame</nav>
+    <div class="hero">
+      <h1>Plusieurs filières.<br><span class="accent">Une même exigence de qualité.</span></h1>
+      <p>Trame réunit des activités complémentaires sous une seule maison : chacune avance à son rythme, toutes suivent les mêmes règles de qualité, de traçabilité et de suivi.</p>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="wrap">
+      <h2>Nos filières</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Livraison</h3>
+          <p>Livraison de repas et de courses, avec suivi de la commande de la préparation jusqu'à la remise.</p>
+          <span class="tag">En activité</span>
+        </article>
+        <article class="card">
+          <h3>Élevage</h3>
+          <p>Production animale suivie de la naissance à la vente, avec des registres clairs et vérifiables.</p>
+          <span class="tag soon">Bientôt</span>
+        </article>
+        <article class="card">
+          <h3>Agriculture</h3>
+          <p>Cultures et transformation, du champ au client, avec un suivi des pratiques et des récoltes.</p>
+          <span class="tag soon">Bientôt</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#fff">
+    <div class="wrap">
+      <h2>Ce qui nous relie</h2>
+      <div class="values">
+        <div><strong>Qualité</strong><span>Des procédures écrites, appliquées et vérifiées, dans chaque filière.</span></div>
+        <div><strong>Traçabilité</strong><span>Savoir d'où vient un produit, où il est passé, et qui l'a traité.</span></div>
+        <div><strong>Suivi</strong><span>Des indicateurs simples, mis à jour régulièrement, pour agir vite.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Nous contacter</h2>
+      <p style="color:var(--muted)">Les coordonnées seront publiées ici prochainement.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© Trame. Tous droits réservés.</div>
+</footer>
+</body>
+</html>
